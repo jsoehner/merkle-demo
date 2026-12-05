@@ -16,8 +16,8 @@
 | Evaluation Layer | Coverage / Status | Audit Confidence Assessment |
 |---|---|---|
 | **First-Party Code (`src/`, `scripts/`)** | **100% Audited** (4 Crypto Primitive(s) Inventoried across Go (6), Shell (3)) | 🟢 **HIGH** (Direct AST & SAST verified) |
-| **Third-Party Supply Chain** | **41.1%** (37 of 90 dependencies cataloged) | 🔴 LOW (Known profiles assimilated) |
-| **Overall Audit Confidence Score** | **41.8%** | 🔴 LOW (45 unassimilated supply chain dependencies) |
+| **Third-Party Supply Chain** | **41.6%** (37 of 89 dependencies cataloged) | 🔴 LOW (Known profiles assimilated) |
+| **Overall Audit Confidence Score** | **42.2%** | 🔴 LOW (44 unassimilated supply chain dependencies) |
 
 | **System OS Inventory** | **Pending Update** | 🟡 **Warning** (Local OS crypto components not yet inventoried) |
 
@@ -63,7 +63,6 @@
 |---|---|---|---|
 | `demo` | UNKNOWN | `pkg:golang/demo` | 🟡 Unassimilated (No upstream CBOM) |
 | `demo` | v0.0.0-20260512205513-da76a94bef6b | `pkg:golang/demo@v0.0.0-20260512205513-da76a94bef6b` | 🟡 Unassimilated (No upstream CBOM) |
-| `dependabot/fetch-metadata` | v3.1.0 | `pkg:github/dependabot/fetch-metadata@v3.1.0` | 🟡 Unassimilated (No upstream CBOM) |
 | `github.com/bwesterb/mtc` | v0.1.3-0.20251105140709-36baf0cc07ae | `pkg:golang/github.com/bwesterb/mtc@v0.1.3-0.20251105140709-36baf0cc07ae` | 🟡 Unassimilated (No upstream CBOM) |
 | `github.com/bwesterb/mtc` | v0.1.3-0.20251105140709-36baf0cc07ae | `pkg:golang/github.com/bwesterb/mtc@v0.1.3-0.20251105140709-36baf0cc07ae` | 🟡 Unassimilated (No upstream CBOM) |
 | `github.com/bwesterb/mtc` | v0.1.3-0.20251105140709-36baf0cc07ae | `pkg:golang/github.com/bwesterb/mtc@v0.1.3-0.20251105140709-36baf0cc07ae` | 🟡 Unassimilated (No upstream CBOM) |
@@ -76,7 +75,8 @@
 | `github.com/cpuguy83/go-md2man/v2` | v2.0.2 | `pkg:golang/github.com/cpuguy83/go-md2man/v2@v2.0.2` | 🟡 Unassimilated (No upstream CBOM) |
 | `github.com/nightlyone/lockfile` | v1.0.0 | `pkg:golang/github.com/nightlyone/lockfile@v1.0.0` | 🟡 Unassimilated (No upstream CBOM) |
 | `github.com/nightlyone/lockfile` | v1.0.0 | `pkg:golang/github.com/nightlyone/lockfile@v1.0.0` | 🟡 Unassimilated (No upstream CBOM) |
-| *... and 30 more unassimilated dependencies* | | | |
+| `github.com/nightlyone/lockfile` | v1.0.0 | `pkg:golang/github.com/nightlyone/lockfile@v1.0.0` | 🟡 Unassimilated (No upstream CBOM) |
+| *... and 29 more unassimilated dependencies* | | | |
 
 ### ⚛️ Post-Quantum Cryptography (PQC) Modernization Roadmap
 
